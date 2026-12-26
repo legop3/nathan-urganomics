@@ -15,6 +15,10 @@ Nobody knows.
 - 🤖 **NathanGPT** - six sentences in an array
 - 💰 **Yearly Pricing** - costs more
 
+- 🪑 **SitOS** - an idle game about sitting
+- 🦐 **Shrimp Dash** - an arcade game about not sitting up
+- 🧠 **Thought Leadership** - an infinite blog
+
 ## 📦 Installation
 
 Open `index.html`. That's it. There is no step 2.

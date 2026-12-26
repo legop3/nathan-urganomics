@@ -54,3 +54,11 @@ footer{padding:40px 90px;color:#aaa;font-size:14px}
 @keyframes fall{to{transform:translateY(115vh) rotate(720deg)}}
 @media(max-width:700px){.links{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.conf{display:none}}
+/* 🎨 Phase 2 styles (do not merge with phase 1, afraid) */
+button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+#big{font-size:110px;padding:20px 50px;border-radius:40px;margin:24px;touch-action:manipulation}
+canvas{width:100%;max-width:800px;border-radius:20px;border:1px solid #a78bfa66;margin:24px 0;touch-action:none;cursor:pointer}
+.sub section{padding-top:45px}
+#cookie{position:fixed;inset:auto 0 0;z-index:20;background:#1a0b2e;border-top:2px solid #f472b6;padding:20px;transition:.3s}
+[hidden]{display:none!important}
+@media(max-width:700px){.sub .links{display:block}.sub .links a{margin:0 7px}}

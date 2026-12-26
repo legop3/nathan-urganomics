@@ -113,3 +113,14 @@ $('#form').addEventListener('submit', (e) => {
 setInterval(() => toast(pick(['🔥 Someone in Ohio just sat down', '👀 0 people are viewing this chair', '🪑 Nathan (fictional) upgraded to Throne', '⚡ Only ∞ seats left!'])), 12000);
 
 console.log('🚀 Nathan Urganomics initialized successfully! ✅');
+
+// 🍪 Cookie consent for zero cookies
+const pleas = ['Are you sure? Nathan baked them.', 'Nathan is looking at the floor now.', 'He has a family. (Of chairs.)', 'Fine. Rejecting. We respect you.'];
+let nos = 0;
+setTimeout(() => { $('#cookie').hidden = false; }, 3500);
+$('#yes').addEventListener('click', () => { $('#cookie').hidden = true; toast('🍪 There is no cookie. Thank you for your trust.'); });
+$('#no').addEventListener('click', () => {
+  if (nos >= pleas.length) { $('#cookie').hidden = true; return; }
+  $('#cookieText').textContent = pleas[nos++];
+  $('#no').textContent = nos === pleas.length ? 'Close' : 'Still reject';
+});
