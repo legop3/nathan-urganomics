@@ -1,0 +1,56 @@
+/* 🎨 Modern, sleek, beautiful design system */
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:#0a0118;color:#eee;font-family:Inter,system-ui,sans-serif;text-align:center;overflow-x:hidden;line-height:1.6}
+a{color:#c4b5fd;text-decoration:none}
+.banner{background:linear-gradient(90deg,#7c3aed,#db2777);padding:8px;font-size:14px}
+.banner a{color:#fff;text-decoration:underline}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 5vw;background:#0a0118bb;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff1a}
+.links a{margin:0 12px}
+.grad{background:linear-gradient(90deg,#a78bfa,#f472b6,#22d3ee,#a78bfa);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:g 5s linear infinite}
+@keyframes g{to{background-position:300%}}
+header{padding:90px 5vw 50px;max-width:1000px;margin:auto}
+h1{font-size:clamp(38px,7vw,76px);line-height:1.08;margin:20px 0}
+header p{font-size:20px;color:#bbb;max-width:680px;margin:0 auto 28px}
+small{display:block;margin-top:16px;color:#aaa}
+section{padding:70px 5vw;max-width:1200px;margin:auto}
+section>h2{font-size:clamp(28px,5vw,44px);margin-bottom:28px}
+button{background:linear-gradient(90deg,#7c3aed,#db2777);color:#fff;border:0;border-radius:99px;padding:12px 24px;font:700 16px inherit;font-family:inherit;cursor:pointer;transition:.3s;box-shadow:0 0 28px #7c3aed88;margin:4px}
+button:hover{transform:scale(1.08) rotate(-1deg)}
+.ghost{background:#ffffff12;box-shadow:none;border:1px solid #ffffff33}
+.pill{display:inline-block;font-size:13px;padding:4px 14px;border-radius:99px;background:#7c3aed44;border:1px solid #a78bfa66}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:22px}
+.card{background:#ffffff0d;border:1px solid #ffffff22;border-radius:24px;padding:28px;backdrop-filter:blur(12px);transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 60px #7c3aed55}
+.card i{font-size:42px;font-style:normal}
+.card p{margin:14px 0}
+.stats h2{font-size:48px}
+.hot{border:2px solid #f472b6}
+.wide{max-width:700px;margin:30px auto}
+.muted{color:#aaa;font-size:14px}
+#chair{font-size:130px;animation:f 4s ease-in-out infinite;cursor:pointer}
+@keyframes f{50%{transform:translateY(-26px) rotate(12deg)}}
+.marquee{overflow:hidden;white-space:nowrap;padding:22px 0;font-size:22px;color:#999}
+.marquee div{display:inline-block;animation:m 22s linear infinite}
+@keyframes m{to{transform:translateX(-50%)}}
+.blob{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(110px);opacity:.4;z-index:-1}
+.b1{background:#7c3aed;top:80px;left:-120px}.b2{background:#db2777;top:380px;right:0}
+#slouch{width:100%;margin:18px 0;accent-color:#f472b6}
+#shrimp{font-size:90px;transition:.2s}
+.bar{height:10px;background:#ffffff1a;border-radius:9px;margin-top:18px;overflow:hidden}
+#prog{height:100%;width:0;background:linear-gradient(90deg,#7c3aed,#22d3ee);transition:width .4s}
+details{text-align:left;max-width:700px;margin:12px auto;padding:18px;border-radius:16px;background:#ffffff0d;border:1px solid #ffffff22}
+summary{cursor:pointer;font-weight:700}
+footer{padding:40px 90px;color:#aaa;font-size:14px}
+#chatBtn{position:fixed;bottom:20px;right:20px;z-index:9;font-size:24px;padding:14px 18px}
+#chat{position:fixed;bottom:100px;right:20px;z-index:9;width:min(330px,calc(100vw - 40px));background:#1a0b2e;border:1px solid #a78bfa66;border-radius:20px;padding:16px;text-align:left}
+#log{height:220px;overflow:auto;margin:10px 0;font-size:14px}
+#log p{background:#ffffff14;padding:8px 12px;border-radius:12px;margin:6px 0;overflow-wrap:anywhere}
+#log .me{background:#7c3aed;margin-left:40px}
+#form{display:flex}#msg{flex:1;min-width:0;border-radius:99px;border:0;padding:10px 14px}
+#toast{position:fixed;bottom:24px;left:20px;z-index:8;max-width:calc(100vw - 120px);background:#1a0b2e;border:1px solid #a78bfa66;border-radius:14px;padding:12px 18px;font-size:14px;opacity:0;transition:.4s;pointer-events:none}
+#toast.on{opacity:1}
+.conf{position:fixed;top:-50px;z-index:99;font-size:28px;pointer-events:none;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(720deg)}}
+@media(max-width:700px){.links{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.conf{display:none}}
